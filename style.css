@@ -1,0 +1,120 @@
+/* Сброс */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f5f7fa;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Шапка */
+.header {
+  background: #fff;
+  padding: 15px 30px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #1c1c80;
+}
+
+.logo span {
+  color: red;
+}
+
+/* Центр */
+main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Блок формы */
+.login-box {
+  background: #fff;
+  border: 2px solid #f6b900;
+  border-radius: 15px;
+  padding: 30px 25px;
+  width: 350px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.login-box h2 {
+  color: #1c1c80;
+  margin-bottom: 20px;
+}
+
+/* Кнопки выбора роли */
+.role-select {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.role-select button {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  cursor: pointer;
+  background: #f1f1f1;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.role-select button:first-child {
+  border-radius: 10px 0 0 10px;
+}
+
+.role-select button:last-child {
+  border-radius: 0 10px 10px 0;
+}
+
+.role-select .active {
+  background: #1c1c80;
+  color: #fff;
+}
+
+/* Поля */
+form input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  background: #ff6d6d;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.submit-btn:hover {
+  background: #e25555;
+}
+
+.qr-text {
+  margin-top: 12px;
+  font-size: 13px;
+  color: gray;
+}
+
+
+
